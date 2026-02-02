@@ -10,3 +10,5 @@ ex :
 - def fonction() -> None:       
 - def fonction2() -> list:       
 - etc
+
+> on n'utilise pas l'IA ou au minimum et on écrit quand on l'a utilisée 
