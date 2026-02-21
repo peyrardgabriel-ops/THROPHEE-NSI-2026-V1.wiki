@@ -25,7 +25,7 @@ W4 : 16 fev :
 ***
 > Ajout de Daphnée dans notre groupe 
 
-> Robin : Debug de l'organisation (difficultés - plusieurs heures - mais finalement que 3 lignes de codes manquantes). Ajout des animations du robot faites par Gabriel dans le code 
+> Robin : Debug de l'organisation (difficultés - plusieurs heures - mais finalement que 3 lignes de codes manquantes). Ajout des animations du robot faites par Gabriel dans le code. Ajout de menu incomplets de début de jeu et de choix de sauvegarde. Ajout des attaques du joueur
 
 ***
 W5 : 23 fev : 
