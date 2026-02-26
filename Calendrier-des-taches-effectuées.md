@@ -31,7 +31,7 @@ W4 : 16 fev :
 W5 : 23 fev : 
 ***
 
-> Robin : fluidification de l'ouverture du jeu (1-2 sec -> presque instantané)
+> Robin : fluidification de l'ouverture du jeu (1-2 sec -> presque instantané). Ajout d'un menu de Game Over. Ajout d'un effet de hover sur les boutons des menus
 
 ***
 W6 : 2 mars : 
